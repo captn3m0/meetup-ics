@@ -28,7 +28,6 @@ jobs:
         uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
       - name: Build
         env:
-          MEETUP_AUTH_ACCESS_TOKEN: ${{ secrets.meetup }}
           STEPS_SETUP_UV_OUTPUTS_UV_VERSION: ${{ steps.setup-uv.outputs.uv-version }}
         run: |
           echo "Installed uv version is ${STEPS_SETUP_UV_OUTPUTS_UV_VERSION}"
